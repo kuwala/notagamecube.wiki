@@ -12,6 +12,7 @@ The Device is designed more of a console for mini games than just a game itself.
 * 4x4 NeoPixel Grid
 * Teensy 3.2
 * All bound on top of a Breadboard
+* ~$30 per dev board 1 option A
 
 # --- Long term options ---
 
@@ -21,7 +22,7 @@ Longer to develop, cheap because I own a lot of the parts, or will make my own b
 * 4x4 Neopixel grid. (own 1)
 * $1.22 [MCP23017 Port expander chip](https://www.taydaelectronics.com/mcp23017-16-bit-i-o-expander-with-i2c-interface-ic.html) (own 2)
 * $1.20 for 16 [Tactile Switchs](http://www.taydaelectronics.com/tact-switch-12-12mm-4-3mm-through-hole-spst-no.html) (own bunch)
-* more costs to add later
+* ~$30 per dev board 1 option A
 
 
 ## Hardware Build Option B (Adafruit)
@@ -34,5 +35,6 @@ Per side prices:
 * ($22 per side * 6 sides) + $20 teensy + some kind of housing
 * [Adafruit 4x4 PCB](https://www.adafruit.com/product/1616)
 * [Adafruit 4x4 Elastomer Keypad](https://www.adafruit.com/product/1611)
+* ~$44 per dev board 1 option B
 
 
