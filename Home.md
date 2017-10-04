@@ -6,23 +6,25 @@ The finished device should be very minimal just lights and buttons evenly spaced
 
 The Device is designed more of a console for mini games than just a game itself. Picking it up and turning it on will allow you to select a game to load. The games are puzzle games or sound rhythm games, or memory matching games. Games with an emphasis on simple designs where lots of buttons and leds can be used. We will make an open source API for easily creating games with. So that us and others can easily add games to the device.
 
+
 ## Development Board 1
 1 Mock face/side for the cube. With lights and buttons separated out from each other for ease of hardware editing. All on top of a breadboard with a teensy on it. For each of connections to Computer to edit code.
 * 4x4 Button array
 * 4x4 NeoPixel Grid
 * Teensy 3.2
-* All bound on top of a Breadboard
-* ~$30 per dev board 1 option A
+* All bound on top of a $5 Breadboard 
+* ~$35 per dev board 1 option A
 
 # --- Long term options ---
 
 ## Hardware Build Option A (Homebrew)
 Longer to develop, cheap because I own a lot of the parts, or will make my own boards. 
-* 4x4 button array (own 1)
-* 4x4 Neopixel grid. (own 1)
+* $3 4x4 button array (own 1)
+* $10 4x4 Neopixel grid. (own 1) (cheaper to make one)
 * $1.22 [MCP23017 Port expander chip](https://www.taydaelectronics.com/mcp23017-16-bit-i-o-expander-with-i2c-interface-ic.html) (own 2)
 * $1.20 for 16 [Tactile Switchs](http://www.taydaelectronics.com/tact-switch-12-12mm-4-3mm-through-hole-spst-no.html) (own bunch)
-* ~$30 per dev board 1 option A
+
+* ~$35 per dev board 1 option A
 
 
 ## Hardware Build Option B (Adafruit)
@@ -35,6 +37,6 @@ Per side prices:
 * ($22 per side * 6 sides) + $20 teensy + some kind of housing
 * [Adafruit 4x4 PCB](https://www.adafruit.com/product/1616)
 * [Adafruit 4x4 Elastomer Keypad](https://www.adafruit.com/product/1611)
-* ~$44 per dev board 1 option B
+* ~$50 per dev board 1 option B
 
 
