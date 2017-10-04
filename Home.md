@@ -15,16 +15,16 @@ The Device is designed more of a console for mini games than just a game itself.
 
 # --- Long term options ---
 
-## Hardware Build Option A
+## Hardware Build Option A (Homebrew)
 Longer to develop, cheap because I own a lot of the parts, or will make my own boards. 
-* 4x4 button array
-* 4x4 Neopixel grid.
-* $1.22 [MCP23017 Port expander chip](https://www.taydaelectronics.com/mcp23017-16-bit-i-o-expander-with-i2c-interface-ic.html)
-* $1.20 for 16 [Tactile Switchs](http://www.taydaelectronics.com/tact-switch-12-12mm-4-3mm-through-hole-spst-no.html)
+* 4x4 button array (own 1)
+* 4x4 Neopixel grid. (own 1)
+* $1.22 [MCP23017 Port expander chip](https://www.taydaelectronics.com/mcp23017-16-bit-i-o-expander-with-i2c-interface-ic.html) (own 2)
+* $1.20 for 16 [Tactile Switchs](http://www.taydaelectronics.com/tact-switch-12-12mm-4-3mm-through-hole-spst-no.html) (own bunch)
 * more costs to add later
 
 
-## Hardware Build Option B
+## Hardware Build Option B (Adafruit)
 Use Adafruit parts it will be quicker look nicer but cost more money, not as flexible.
 Biggest con is that the LEDs are only single color and not dimmable.
 Per side prices:
